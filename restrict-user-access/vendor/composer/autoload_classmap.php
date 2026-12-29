@@ -45,6 +45,8 @@ return array(
     'RestrictUserAccess\\Shortcode\\ShortcodeInterface' => $baseDir . '/src/Shortcode/ShortcodeInterface.php',
     'RestrictUserAccess\\Shortcode\\ShortcodeService' => $baseDir . '/src/Shortcode/ShortcodeService.php',
     'RestrictUserAccess\\Shortcode\\UserLevels' => $baseDir . '/src/Shortcode/UserLevels.php',
-    'RestrictUserAccess\\Support\\InstanceTrait' => $baseDir . '/src/Support/InstanceTrait.php',
+    'RestrictUserAccess\\Support\\Utility\\Arr' => $baseDir . '/src/Support/Utility/Arr.php',
+    'RestrictUserAccess\\Support\\Utility\\Primitive' => $baseDir . '/src/Support/Utility/Primitive.php',
+    'RestrictUserAccess\\Support\\Utility\\Str' => $baseDir . '/src/Support/Utility/Str.php',
     'RestrictUserAccess\\Support\\WPDBAwareTrait' => $baseDir . '/src/Support/WPDBAwareTrait.php',
 );

@@ -60,7 +60,9 @@ class ComposerStaticInit2ccd583eeba8d10d412fb1f602b543ce
         'RestrictUserAccess\\Shortcode\\ShortcodeInterface' => __DIR__ . '/../..' . '/src/Shortcode/ShortcodeInterface.php',
         'RestrictUserAccess\\Shortcode\\ShortcodeService' => __DIR__ . '/../..' . '/src/Shortcode/ShortcodeService.php',
         'RestrictUserAccess\\Shortcode\\UserLevels' => __DIR__ . '/../..' . '/src/Shortcode/UserLevels.php',
-        'RestrictUserAccess\\Support\\InstanceTrait' => __DIR__ . '/../..' . '/src/Support/InstanceTrait.php',
+        'RestrictUserAccess\\Support\\Utility\\Arr' => __DIR__ . '/../..' . '/src/Support/Utility/Arr.php',
+        'RestrictUserAccess\\Support\\Utility\\Primitive' => __DIR__ . '/../..' . '/src/Support/Utility/Primitive.php',
+        'RestrictUserAccess\\Support\\Utility\\Str' => __DIR__ . '/../..' . '/src/Support/Utility/Str.php',
         'RestrictUserAccess\\Support\\WPDBAwareTrait' => __DIR__ . '/../..' . '/src/Support/WPDBAwareTrait.php',
     );
 

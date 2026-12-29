@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'intoxstudio/restrict-user-access',
-        'pretty_version' => '2.8.5',
-        'version' => '2.8.5.0',
-        'reference' => '66f7e967f18a84616156c2fb87071e81e30f6bdc',
+        'pretty_version' => '2.9',
+        'version' => '2.9.0.0',
+        'reference' => 'd610b93078ce8a02250b0aa74dc2dee4fe374909',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'intoxstudio/restrict-user-access' => array(
-            'pretty_version' => '2.8.5',
-            'version' => '2.8.5.0',
-            'reference' => '66f7e967f18a84616156c2fb87071e81e30f6bdc',
+            'pretty_version' => '2.9',
+            'version' => '2.9.0.0',
+            'reference' => 'd610b93078ce8a02250b0aa74dc2dee4fe374909',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
